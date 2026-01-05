@@ -1,0 +1,1 @@
+/* PromotionOrderEntity removed. See commit history for previous implementation. */
